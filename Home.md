@@ -1,14 +1,14 @@
-## **Welcome to the SwiftUI animations wiki!**
+## **Welcome to the SwiftUI Loading Animations Library. Meticulous SwiftUi loading animations designed purposefully for developers and ready to be used for your next project**
 
-### **Topics include:** 
-* Simple view animation
-* Looping animations
-* Creating back-and-forth animation
-* Working with Springs
-* Using Fluid Springs
-* Using animation easing
-* Creating animation groups
-* Animating gradients
+### **Library:** 
+* Pulsate: Using opacity and scale animations
+* Opacity Pulse
+* Sync Loader
+* Trimmed Path Loader
+* Alert Pulse
+* Infinite Rotating Loader
+
+
 
 
 
