@@ -9,7 +9,7 @@ Meticulous SwiftUI loading animations designed purposefully for developers and r
 * **Sync Loader**
 ![Sync Loader](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/sync_loader.gif)
 * **Trimmed Path Loader**
-https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/trimmed-path_loader.gif
+![SwiftUI Trimmed Path Loader](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/trimmed-path_loader.gif)
 * Alert Pulse
 * Infinite Rotating Loader
 
