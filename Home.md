@@ -2,7 +2,7 @@
 Meticulous SwiftUI loading animations designed purposefully for developers and ready to be used for your next project.
 
 **### Yahoo Weather, Sun & Wind Animation**
-
+![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/sun_and_wind.gif)
 
 ### ## **3D Rotation Loader**
 ![3D Rotation Spinner](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/3d_rotation_spinner.gif)
