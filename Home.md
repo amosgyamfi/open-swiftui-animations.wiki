@@ -1,6 +1,8 @@
 ## **Welcome to the SwiftUI Loading Animations Library.**
 Meticulous SwiftUI loading animations designed purposefully for developers and ready to be used for your next project.
 
+### ## **3D Rotation Loader**
+
 ### **Library:** 
 * **Pulsate**: Using opacity and scale animations
 ![SwiftUI pulsate loading animation](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/pulsate.gif)
