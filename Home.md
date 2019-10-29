@@ -7,7 +7,6 @@ Meticulous SwiftUI loading animations designed purposefully for developers and r
 * **Pulsate**: Using opacity and scale animations
 ![SwiftUI pulsate loading animation](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/pulsate.gif)
 
-* Opacity Pulse
 * **Sync Loader**
 ![Sync Loader](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/sync_loader.gif)
 * **Trimmed Path Loader**
@@ -16,8 +15,6 @@ Meticulous SwiftUI loading animations designed purposefully for developers and r
 **Activity Loader**
 ![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/activity_loader.gif)
 
-* Alert Pulse
-* Infinite Rotating Loader
 
 
 
