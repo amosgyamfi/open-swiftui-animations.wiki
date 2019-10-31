@@ -1,6 +1,9 @@
 ## **Welcome to the SwiftUI Loading Animations Library.**
 Meticulous SwiftUI loading animations designed purposefully for developers and ready to be used for your next project.
 
+**### Radar Loading Spinner**
+![Radar](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/radar_spinner.gif)
+
 **### Yahoo Weather, Sun & Wind Animation**
 ![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/sun_and_wind.gif)
 
