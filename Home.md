@@ -4,6 +4,9 @@ Meticulous SwiftUI loading animations designed purposefully for developers and r
 **### Radar Loading Spinner**
 ![Radar](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/radar_spinner.gif)
 
+**### Spinning Intersecting Circles**
+![Spinning circles](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/intersecting_circles_spinner.gif)
+
 **### Yahoo Weather, Sun & Wind Animation**
 ![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/sun_and_wind.gif)
 
