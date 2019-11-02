@@ -1,6 +1,9 @@
 ## **Welcome to the SwiftUI Loading Animations Library.**
 Meticulous SwiftUI loading animations designed purposefully for developers and ready to be used for your next project.
 
+**### Hollow Dots Spinner**
+![Hollow Dots Spinner](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/hollow_dots_loading.gif)
+
 **### Radar Loading Spinner**
 ![Radar](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/radar_spinner.gif)
 
