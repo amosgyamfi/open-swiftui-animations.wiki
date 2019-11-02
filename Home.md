@@ -4,6 +4,9 @@ Meticulous SwiftUI loading animations designed purposefully for developers and r
 ### ## **3D Rotation Loader**
 ![3D Rotation Spinner](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/3d_rotation_spinner.gif)
 
+### **Swapping Squares Spinner**
+![Swapping Squares Spinner](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/swapping_squares_spinner.gif)
+
 ### **Scalling/Rotating Spinner**
 ![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/square_spinner.gif)
 
