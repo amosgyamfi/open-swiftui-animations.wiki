@@ -1,6 +1,9 @@
 ## **Welcome to the SwiftUI Loading Animations Library.**
 Meticulous SwiftUI loading animations designed purposefully for developers and ready to be used for your next project.
 
+### **Rectangle Filling Loader**
+![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/filling_rectangle.gif)
+
 ### ## **3D Rotation Loader**
 ![3D Rotation Spinner](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/3d_rotation_spinner.gif)
 
@@ -10,7 +13,6 @@ Meticulous SwiftUI loading animations designed purposefully for developers and r
 ### **Scalling/Rotating Spinner**
 ![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/square_spinner.gif)
 
-
 **### Hollow Dots Spinner**
 ![Hollow Dots Spinner](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/hollow_dots_loading.gif)
 
@@ -19,9 +21,6 @@ Meticulous SwiftUI loading animations designed purposefully for developers and r
 
 **### Spinning Intersecting Circles**
 ![Spinning circles](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/intersecting_circles_spinner.gif)
-
-### **Rectangle Filling Loader**
-![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/filling_rectangle.gif)
 
 **### Yahoo Weather, Sun & Wind Animation**
 ![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/sun_and_wind.gif)
