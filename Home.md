@@ -4,6 +4,9 @@ Meticulous SwiftUI loading animations designed purposefully for developers and r
 ### **Scalling & Rotating SwiftUI Loader**
 ![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/scalling_rotating.gif)
 
+**### SwiftUI PacMan Loader**
+![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/swiftUI_pacman_twitter.gif)
+
 ### **Rectangle Filling Loader**
 ![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/filling_rectangle.gif)
 
