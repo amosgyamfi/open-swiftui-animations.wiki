@@ -1,5 +1,5 @@
 ## **Welcome to the SwiftUI Loading Animations Library.**
-Meticulous SwiftUI animations designed purposefully for developers and ready to be used for your next project. Browse, find what fits your needs. Each animation has the SwiftUI project file as well as a gif-guided animation with code preview. 
+Meticulous SwiftUI animations designed purposefully for developers and ready to be used for your next project. Browse, find what fits your needs. Each animation has the SwiftUI project file as well as an animated GIF with code preview. 
 
 ### **Scalling & Rotating SwiftUI Loader**
 ![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/scalling_rotating.gif)
