@@ -1,6 +1,9 @@
 ## **Welcome to the SwiftUI Loading Animations Library.**
 Meticulous SwiftUI animations designed purposefully for developers and ready to be used for your next project. Browse, find what fits your needs and download. Each animation has a SwiftUI project file as well as an animated GIF with code preview. 
 
+### Shake
+![Shake](https://github.com/amosgyamfi/swiftui-animation-library/blob/master/shake.gif)
+
 ### Ball
 ![](https://github.com/amosgyamfi/swiftui-animation-library/blob/master/ball.gif)
 
