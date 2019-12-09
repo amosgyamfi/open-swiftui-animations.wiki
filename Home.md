@@ -1,4 +1,4 @@
-## **Welcome to the SwiftUI Loading Animations Library.**
+## **Welcome to the SwiftUI Animation Library.**
 Meticulous SwiftUI animations designed purposefully for developers and ready to be used for your next project. The library also includes spring animations with animation parameters calculated and chosen using Science (Physics). Browse, find what fits your needs and download. Each animation has a SwiftUI project file as well as an animated GIF with code preview. 
 
 ### Shake
