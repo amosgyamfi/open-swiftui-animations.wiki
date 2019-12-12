@@ -54,6 +54,9 @@ Meticulous SwiftUI animations designed purposely for developers and ready to be 
 **Activity Loader**
 ![](https://github.com/amosgyamfi/swiftui-loading-animations/blob/master/activity_loader.gif)
 
+**Activity Loader**
+![](https://github.com/amosgyamfi/swiftui-animation-library/blob/master/circular_motion.gif)
+
 
 
 
