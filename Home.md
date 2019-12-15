@@ -1,6 +1,9 @@
 ## **Welcome to the SwiftUI Animation Library.**
 Meticulous SwiftUI animations designed purposely for developers and ready to be used for your next project. The library also includes spring animations with animation parameters calculated and chosen using Science (Physics). It contains spring animations such as **Inertial Bounce, Shake, Twirl, Jelly, Jiggle, Rubber Band, Kitchen Sink and Wobble effects**. Browse, find what fits your needs and download. Each animation has a SwiftUI project file as well as an animated GIF with code preview. 
 
+### Face-ID Style 3D Rotation
+![](https://github.com/amosgyamfi/swiftui-animation-library/blob/master/face-id_style_3d_rotation.gif)
+
 ### Twitter Like Animation
 ![](https://github.com/amosgyamfi/swiftui-animation-library/blob/master/twitter_like.gif)
 
